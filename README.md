@@ -7,7 +7,7 @@ web development is the proccess of creating websites and web applications.HTML p
 
 learning HTML is a useful step because it teaches you how browsers organize headings, paragraphs, images, links, lists, and other types of content
 
-![Laptop displaying programming code on a desk](https://c8.alamy.com/comp/PF3PC9/desktop-source-code-and-technology-background-developer-or-programer-with-coding-and-programming-wallpaper-by-computer-language-and-source-code-com-PF3PC9.jpg)
+![Laptop displaying programming code on a desk](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2yOUWXHdJMKKKZigitcAHN09333JCA6fdC6HvY0ZPag&s=10)
 
 ### HTML element Demonstrated
 This beginner-friendly webpage include the following elements:
@@ -18,6 +18,6 @@ This beginner-friendly webpage include the following elements:
 -A list for grouping related items
 -A hyperlink for visiting another webpage
 
-
-
+---
+Copyright! Welcome to Kantipur international college
 
